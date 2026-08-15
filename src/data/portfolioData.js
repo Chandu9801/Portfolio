@@ -9,7 +9,7 @@ export const portfolioData = {
     email: "ck597436@gmail.com",
     phone: "+91 9801360997",
     whatsapp: "https://wa.me/919801360997",
-    github: "https://github.com/",
+    github: "https://github.com/Chandu9801",
     linkedin: "https://www.linkedin.com/",
     institution: "NSHM Knowledge Campus, Durgapur",
     university: "MAKAUT University",
@@ -109,7 +109,7 @@ export const portfolioData = {
         "Role-based route guarding & sanitization",
         "MongoDB schema with validation & indexing"
       ],
-      github: "https://github.com/",
+      github: "https://github.com/Chandu9801/Portfolio",
       demo: "#"
     },
     {
@@ -126,7 +126,7 @@ export const portfolioData = {
         "Custom error handling middleware & response formatting",
         "Postman collection tested across 30+ endpoints"
       ],
-      github: "https://github.com/",
+      github: "https://github.com/Chandu9801/Portfolio",
       demo: "#"
     },
     {
@@ -143,7 +143,7 @@ export const portfolioData = {
         "Model accuracy, precision, recall & ROC-AUC scoring",
         "Tested on standard classification & regression benchmarks"
       ],
-      github: "https://github.com/",
+      github: "https://github.com/Chandu9801/Portfolio",
       demo: "#"
     },
     {
@@ -160,7 +160,7 @@ export const portfolioData = {
         "Smooth Framer Motion entrance & scroll transitions",
         "Full responsive glassmorphic mobile navigation"
       ],
-      github: "https://github.com/",
+      github: "https://github.com/Chandu9801/Portfolio",
       demo: "#"
     }
   ],
